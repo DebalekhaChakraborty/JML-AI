@@ -1,0 +1,33 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*credentials*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated JML runtime stores
+jml_chat/data/approvals/
+jml_chat/data/audit/
+jml_chat/data/executions/
+jml_chat/data/requests/
+
+# Build and generated output
+dist/
+build/
+*.egg-info/
+.coverage
+htmlcov/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/

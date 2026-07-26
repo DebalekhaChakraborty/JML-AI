@@ -1,0 +1,16 @@
+{
+  "jml_type": "joiner",
+  "request": {
+    "employee_display_name": "Graph Fail",
+    "employee_upn": "nonexistent.user@example.onmicrosoft.com",
+    "role": "IT Support L2",
+    "department": "IT",
+    "location": "India",
+    "employment_type": "fte",
+    "start_date": "2026-02-15",
+    "manager_upn": "ashok.giri@example.onmicrosoft.com",
+    "requested_groups": [
+      "AZURE-READERS"
+    ]
+  }
+}

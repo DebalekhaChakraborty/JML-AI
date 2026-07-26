@@ -1,0 +1,15 @@
+{
+  "jml_type": "mover",
+  "request": {
+    "employee_upn": "ravi.mover@example.onmicrosoft.com",
+    "new_role": "Team Lead",
+    "department": "Payments",
+    "location": "India",
+    "employment_type": "fte",
+    "effective_date": "2026-02-20",
+    "manager_upn": "ashok.giri@example.onmicrosoft.com",
+    "remove_groups": [
+      "PAYMENTS-INITIATOR"
+    ]
+  }
+}

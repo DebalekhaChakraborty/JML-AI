@@ -1,0 +1,13 @@
+{
+  "jml_type": "leaver",
+  "request": {
+    "employee_upn": "mani.leaver@example.onmicrosoft.com",
+    "end_date": "2026-02-10",
+    "manager_upn": "ashok.giri@example.onmicrosoft.com",
+    "leaver_reason": "contract end",
+    "remove_groups": [
+      "DBA-PROD",
+      "BACKUP-OPS"
+    ]
+  }
+}

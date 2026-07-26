@@ -1,0 +1,87 @@
+{
+  "packages": [
+    {
+      "name": "Finance Analyst",
+      "role": "finance analyst",
+      "department": "finance",
+      "location": "india",
+      "employment_type": "fte",
+      "groups": [
+        "FIN-ANALYST-READ",
+        "SHAREPOINT-FIN",
+        "POWERBI-CONSUMERS"
+      ],
+      "license_bundle": "M365 E3 (optional)",
+      "tags": [
+        "finance",
+        "analyst",
+        "india"
+      ]
+    },
+    {
+      "name": "DBA - Prod Support",
+      "role": "dba",
+      "department": "it",
+      "location": "",
+      "employment_type": "fte",
+      "groups": [
+        "DBA-PROD",
+        "SQL-OPS",
+        "BACKUP-OPS"
+      ],
+      "license_bundle": "M365 E3 (optional)",
+      "tags": [
+        "dba",
+        "prod"
+      ]
+    },
+    {
+      "name": "IT Support - L2",
+      "role": "it support l2",
+      "department": "it",
+      "location": "",
+      "employment_type": "fte",
+      "groups": [
+        "IT-L2-SUPPORT",
+        "SERVICEDESK-TOOLS",
+        "AZURE-READERS"
+      ],
+      "license_bundle": "M365 E5 (optional)",
+      "tags": [
+        "it",
+        "support"
+      ]
+    },
+    {
+      "name": "Payments Team Lead",
+      "role": "team lead",
+      "department": "payments",
+      "location": "",
+      "employment_type": "fte",
+      "groups": [
+        "PAYMENTS-TEAMLEAD",
+        "PAYMENTS-APPROVER"
+      ],
+      "license_bundle": "M365 E3 (optional)",
+      "tags": [
+        "payments",
+        "lead"
+      ]
+    },
+    {
+      "name": "Payments Initiator",
+      "role": "payments initiator",
+      "department": "payments",
+      "location": "",
+      "employment_type": "fte",
+      "groups": [
+        "PAYMENTS-INITIATOR"
+      ],
+      "license_bundle": "M365 E3 (optional)",
+      "tags": [
+        "payments",
+        "initiator"
+      ]
+    }
+  ]
+}

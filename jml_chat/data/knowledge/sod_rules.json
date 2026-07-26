@@ -1,0 +1,22 @@
+{
+  "privileged_groups": [
+    "AZURE-READERS",
+    "DBA-PROD",
+    "PAYMENTS-APPROVER"
+  ],
+  "conflicts": [
+    {
+      "name": "Payments SoD: Initiator vs Approver",
+      "set_a": [
+        "PAYMENTS-INITIATOR"
+      ],
+      "set_b": [
+        "PAYMENTS-APPROVER"
+      ]
+    }
+  ],
+  "policy_notes": [
+    "Privileged group membership requires explicit approval and audit evidence.",
+    "SoD conflicts must be resolved before execution."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "jml_type": "joiner",
+  "request": {
+    "employee_display_name": "Asha Tester",
+    "employee_upn": "asha.tester@example.onmicrosoft.com",
+    "role": "Finance Analyst",
+    "department": "Finance",
+    "location": "India",
+    "employment_type": "fte",
+    "employee_password": "ExampleTempPassword#2026!",
+    "start_date": "2026-02-15",
+    "manager_upn": "ashok.giri@example.onmicrosoft.com"
+  }
+}
