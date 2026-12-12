@@ -1,0 +1,81 @@
+{
+  "description": "Request field names from jml_chat/test_cases without values",
+  "sample": [
+    {
+      "fixture": "failure_graph_403.json",
+      "type": "joiner",
+      "fields": [
+        "employee_display_name",
+        "employee_upn",
+        "role",
+        "department",
+        "location",
+        "employment_type",
+        "start_date",
+        "manager_upn",
+        "requested_groups"
+      ]
+    },
+    {
+      "fixture": "joiner_finance_analyst.json",
+      "type": "joiner",
+      "fields": [
+        "employee_display_name",
+        "employee_upn",
+        "role",
+        "department",
+        "location",
+        "employment_type",
+        "employee_password",
+        "start_date",
+        "manager_upn"
+      ]
+    },
+    {
+      "fixture": "joiner_missing_fields.json",
+      "type": "joiner",
+      "fields": [
+        "employee_upn",
+        "role"
+      ]
+    },
+    {
+      "fixture": "leaver_disable_user.json",
+      "type": "leaver",
+      "fields": [
+        "employee_upn",
+        "end_date",
+        "manager_upn",
+        "leaver_reason",
+        "remove_groups"
+      ]
+    },
+    {
+      "fixture": "mover_promo_team_lead.json",
+      "type": "mover",
+      "fields": [
+        "employee_upn",
+        "new_role",
+        "department",
+        "location",
+        "employment_type",
+        "effective_date",
+        "manager_upn",
+        "remove_groups"
+      ]
+    },
+    {
+      "fixture": "mover_sod_conflict.json",
+      "type": "mover",
+      "fields": [
+        "employee_upn",
+        "new_role",
+        "department",
+        "employment_type",
+        "effective_date",
+        "manager_upn",
+        "requested_groups"
+      ]
+    }
+  ]
+}
